@@ -1,0 +1,1 @@
+print('Please re-run the previous cell to regenerate app.py')
